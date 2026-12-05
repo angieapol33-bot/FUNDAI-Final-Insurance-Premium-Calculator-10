@@ -60,7 +60,7 @@ Medical Cost Personal Dataset
 
 [Dataset Source](https://www.kaggle.com/datasets/mirichoi0218/insurance)
 
-The original dataset reuse license remains to be verified.
+Kaggle lists the dataset under the [Open Database License (ODbL) v1.0](https://opendatacommons.org/licenses/odbl/1-0/) and [Database Contents License (DbCL) v1.0](https://opendatacommons.org/licenses/dbcl/1-0/). We use the dataset for educational purposes, subject to the license terms and source attribution. The original data ownership and collection history have not been independently verified.
 
 ## Model Performance
 
@@ -147,7 +147,7 @@ Users should provide sample or fictional information when accessing the public d
 
 ## AI-Use Disclosure
 
-AI-assisted tools were used for coding assistance, debugging, documentation improvements, and test case preparation, and standalone Gradio packaging. The project members are responsible for reviewing, testing, and understanding the implementation.
+AI-assisted tools were used for coding assistance, debugging, documentation improvements, and test case preparation and standalone Gradio packaging. The project members are responsible for reviewing, testing, and understanding the implementation.
 
 ## Academic Year
 
