@@ -4,7 +4,7 @@
 
 - **Course:** Fundamentals of Artificial Intelligence (FUNDAI)
 - **Section:** 09282-FUNDAI
-- **Group:** 3
+- **Group:** 10
 - **Topic:** 10 - Insurance Premium Calculator
 - **Instructor:** Mr. Wilson Gayo
 
