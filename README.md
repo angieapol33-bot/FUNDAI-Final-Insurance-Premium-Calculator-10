@@ -60,6 +60,8 @@ Medical Cost Personal Dataset
 
 [Dataset Source](https://www.kaggle.com/datasets/mirichoi0218/insurance)
 
+The original dataset reuse license remains to be verified.
+
 ## Model Performance
 
 | Model | MAE (USD) | RMSE (USD) | R² |
@@ -91,6 +93,8 @@ The success rate refers to the selected functional test cases, not the overall p
 
 ## How to Run the Application
 
+### Option 1: Google Colab
+
 1. Open the notebook using the Google Colab link below.
 2. Select Runtime.
 3. Click Restart session and run all.
@@ -101,12 +105,38 @@ The success rate refers to the selected functional test cases, not the overall p
 
 [Open in Google Colab](https://colab.research.google.com/github/angieapol33-bot/FUNDAI-Final-Insurance-Premium-Calculator-10/blob/main/Insurance_Premium_Calculator.ipynb)
 
+### Option 2: Standalone Gradio application (Windows)
+
+Download `Insurance-Premium-Calculator.zip` from the group submission folder and extract it. Open PowerShell in the extracted folder. Python 3.12.10 was successfully tested on Windows.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m unittest test_model -v
+.\.venv\Scripts\python.exe check_model.py
+.\.venv\Scripts\python.exe app.py
+```
+
+Open the local URL printed in PowerShell (normally http://127.0.0.1:7860). Use fictional sample profiles only. Keep the terminal open while using the app; press Ctrl+C to stop it. The ZIP includes the exported trained pipeline, so retraining and downloading the dataset are not required. Internet access is needed for the initial dependency installation. Only load the trusted model exported by the group. The Flag button may save sample inputs locally.
+
+Core dependencies pinned in the ZIP: scikit-learn 1.6.1, NumPy 2.4.6, Pandas 2.2.3, Joblib 1.6.0 and Gradio 6.32.0. Colab used Python 3.13.18; the local application was tested with Python 3.12.10.
+
+## Local Testing Results
+
+| Profile | Monthly (USD) | Annual (USD) | Category | Colab comparison |
+|---|---:|---:|---|---|
+| Normal | 676.58 | 8,118.98 | Moderate | Match |
+| Minimum | 210.18 | 2,522.17 | Low | Match |
+| Maximum | 4,127.36 | 49,528.35 | High | Match |
+
+Both local unit test methods passed (2/2). Submit, Clear and the first example profile were tested successfully in the local browser. Matching outputs for three profiles do not establish overall model accuracy.
+
 ## Task Distribution
 
 | Member | Responsibilities |
 |---|---|
 | Angeline Grace Joy Apolinar | Data preparation, preprocessing, EDA, and repository management |
-| Erick Lyndon Redondo | Input validation, interface improvements, software testing, and documentation |
+| Erick Lyndon Redondo | Input validation, interface improvements, software testing, standalone Gradio verification, and documentation |
 | Christian Paul Villarin | Model development, hyperparameter tuning, and performance evaluation |
 
 ## Ethics and Limitations
@@ -117,7 +147,7 @@ Users should provide sample or fictional information when accessing the public d
 
 ## AI-Use Disclosure
 
-AI-assisted tools were used for coding assistance, debugging, documentation improvements, and test case preparation. The project members are responsible for reviewing, testing, and understanding the implementation.
+AI-assisted tools were used for coding assistance, debugging, documentation improvements, and test case preparation, and standalone Gradio packaging. The project members are responsible for reviewing, testing, and understanding the implementation.
 
 ## Academic Year
 
